@@ -1,1 +1,1 @@
-Welcome to the garlicts wiki!
+完善中。。。
